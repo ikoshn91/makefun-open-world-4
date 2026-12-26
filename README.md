@@ -1,8 +1,8 @@
 # LENTERA SENJA
 
 [![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/ikoshn91/makefun-open-world-4/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/ikoshn91/makefun-open-world-4/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 Entri make.fun untuk bounty **best-open-world-game-20261224-0000** di
 [make.fun](https://make.fun/bounty/best-open-world-game-20261224-0000).
